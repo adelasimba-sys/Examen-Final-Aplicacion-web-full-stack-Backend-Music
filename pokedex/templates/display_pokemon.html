@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+  <p>Has elegido el pokemon: <strong>{{ pokemon.name|capfirst }}</strong></p>
+  <h3>Detalles de Pokemon</h3>
+  <ul>
+    <li>Tipo: {{ pokemon.type }}</li>
+    <li>Peso: {{ pokemon.weight }}</li>
+    <li>Altura: {{ pokemon.height }}</li>
+    <li>Entrenador: {{ pokemon.trainer }}</li>
+  </ul>
+{% endblock %}
